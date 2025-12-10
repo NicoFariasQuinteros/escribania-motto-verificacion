@@ -1,0 +1,88 @@
+<!--
+Archivo: index.html
+Instrucciones rápidas para GitHub Pages:
+1. Crear un repositorio público en GitHub (ej: nombre "mi-negocio-verificacion").
+2. Subir este archivo como `index.html` a la raíz del repo.
+3. En Settings -> Pages seleccionar la rama `main` (o `master`) y la carpeta `/ (root)`.
+4. GitHub generará una URL tipo: https://<tu-usuario>.github.io/<repo-name>/  
+
+Reemplaza los placeholders debajo (entre doble llaves {{...}}) por tus datos reales antes de subir.
+-->
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verificación - Escribania Motto</title>
+  <meta name="description" content="Página de verificación del negocio para Meta Business. Contiene información legal y contacto.">
+  <style>
+    :root{--bg:#f6f9fb;--card:#ffffff;--accent:#0a7f5a;--muted:#6b7280}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;background:var(--bg);color:#111}
+    .wrap{max-width:900px;margin:48px auto;padding:24px}
+    .card{background:var(--card);border-radius:12px;box-shadow:0 6px 24px rgba(12,18,26,.06);padding:28px}
+    header{display:flex;gap:20px;align-items:center}
+    .logo{width:84px;height:84px;border-radius:10px;background:linear-gradient(135deg,#e6fff2,#eaf7ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    h1{margin:0;font-size:22px}
+    p.lead{margin:6px 0 18px;color:var(--muted)}
+    dl{display:grid;grid-template-columns:150px 1fr;gap:12px 18px}
+    dt{font-weight:600;color:var(--muted)}
+    dd{margin:0}
+    .note{margin-top:18px;padding:14px;border-radius:8px;background:#fff8e6;color:#6a4b00}
+    footer{margin-top:22px;font-size:13px;color:var(--muted)}
+    .btn{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none}
+    @media (max-width:600px){.wrap{margin:20px;padding:12px}.card{padding:18px}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <header>
+        <div class="logo">LOGO</div>
+        <div>
+          <h1>Verificación del negocio — Escribania Motto</h1>
+          <p class="lead">Página creada para demostrar la existencia y datos legales de la empresa ante Meta (Business Verification).</p>
+        </div>
+      </header>
+
+      <hr style="margin:18px 0;border:none;border-top:1px solid #eef2f6">
+
+      <dl>
+        <dt>Nombre legal</dt>
+        <dd>Escribania Motto</dd>
+
+        <dt>CUIT / ID fiscal</dt>
+        <dd>27111140443</dd>
+
+        <dt>Dirección</dt>
+        <dd>Carlos Pellegrini 104, Alcira, Córdoba, Argentina</dd>
+
+        <dt>Teléfono</dt>
+        <dd>0358 4961544</dd>
+
+        <dt>Correo</dt>
+        <dd><a href="mailto:lilimotto@hotmail.com">{{EMAIL_NEGOCIO}}</a></dd>
+
+        <dt>Sitio web</dt>
+        <dd><a href="https://usuario.github.io/nombre-del-repo/">https://usuario.github.io/nombre-del-repo/</a></dd>
+
+        <dt>Actividad</dt>
+        <dd>Servicios de escribanía en Argentina.</dd>
+      </dl>
+
+      <div class="note">
+        <strong>Consejo:</strong> Asegurate que el nombre y la dirección coincidan exactamente con el documento que vas a subir a Meta (AFIP, contrato social, factura, etc.).
+      </div>
+
+      <div style="margin-top:18px">
+        <a class="btn" href="https://usuario.github.io/nombre-del-repo/" target="_blank" rel="noopener noreferrer">Visitar sitio web</a>
+      </div>
+
+      <footer>
+        <p>Si necesitás que lo personalice con tu logo y textos reales, pegame los datos y lo dejo listo para subir a GitHub Pages.</p>
+        <p style="margin-top:6px">Creado automáticamente — Página de verificación.</p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
